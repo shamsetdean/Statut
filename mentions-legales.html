@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mentions légales — {i} SHA</title>
+<style>
+:root{
+  --accent:#2563eb; --accent-light:#dbeafe;
+  --bg:#f8fafc; --surface:#ffffff; --border:#e2e8f0;
+  --text:#0f172a; --muted:#64748b;
+  --warning:#d97706; --warning-bg:#fffbeb; --warning-border:#fde68a;
+  --radius:12px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.7}
+header{padding:1rem 1.5rem;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;background:var(--surface)}
+header strong{color:var(--text)}
+header a{color:var(--muted);text-decoration:none;font-size:.85rem}
+header a:hover{color:var(--accent)}
+main{max-width:700px;margin:0 auto;padding:3rem 1.5rem 5rem}
+h1{font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:.4rem;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:.88rem;margin-bottom:2.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--border)}
+section{margin-bottom:2.1rem;padding-bottom:2.1rem;border-bottom:1px solid var(--border)}
+section:last-of-type{border-bottom:none}
+.label{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+h2{font-size:1.1rem;font-weight:700;margin-bottom:.7rem}
+p{font-size:.91rem;color:var(--muted);margin-bottom:.65rem}
+p:last-child{margin-bottom:0}
+strong{color:var(--text);font-weight:700}
+a{color:var(--accent)}
+.info{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.1rem 1.3rem;margin:.85rem 0}
+.info p{font-size:.87rem;margin-bottom:.4rem}
+.info p:last-child{margin-bottom:0}
+.warn{background:var(--warning-bg);border:1px solid var(--warning-border);border-radius:var(--radius);padding:1rem 1.25rem;margin:.9rem 0;font-size:.87rem;color:#7a4a06}
+footer{max-width:700px;margin:0 auto;padding:1.5rem;font-size:.78rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+
+<header>
+  <strong>{i} SHA — Assistant RH</strong>
+  <a href="index.html">← Retour</a>
+</header>
+
+<main>
+  <h1>Mentions légales</h1>
+  <p class="sub">Conformément à la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (LCEN) et au RGPD.<br>Dernière mise à jour : août 2026.</p>
+
+  <section>
+    <p class="label">01</p>
+    <h2>Éditeur</h2>
+    <div class="info">
+      <p><strong>Nom :</strong> Shams Guettaf — Anthropotech Lab</p>
+      <p><strong>Contact :</strong> <a href="mailto:shamsetdean@gmail.com">shamsetdean@gmail.com</a></p>
+    </div>
+    <p>{i} SHA est un outil expérimental (version bêta) d'assistance RH, à accès restreint aux membres d'une équipe identifiée.</p>
+  </section>
+
+  <section>
+    <p class="label">02</p>
+    <h2>Hébergement et prestataires</h2>
+    <div class="info">
+      <p><strong>Hébergeur du site :</strong> GitHub, Inc. — GitHub Pages, 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</p>
+      <p><strong>Assistant conversationnel :</strong> Chatbase (service tiers) — les messages échangés dans l'interface de chat sont traités par ce prestataire, indépendamment de l'hébergement du site lui-même.</p>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">03</p>
+    <h2>Données personnelles — RGPD</h2>
+    <p>L'accès à l'outil est protégé par un mot de passe partagé au sein de l'équipe. Les échanges avec l'assistant conversationnel sont transmis à <strong>Chatbase</strong>, un prestataire tiers, pour générer les réponses.</p>
+    <div class="warn">
+      ⚠ <strong>Point à valider avant tout usage impliquant des données sensibles :</strong> le recours à un chatbot tiers pour un usage RH peut impliquer un transfert de données hors Union européenne, selon la localisation des serveurs de Chatbase. Ce point (encadrement du transfert, base légale précise, durée de conservation chez le sous-traitant) n'a pas encore fait l'objet d'une revue juridique complète. En attendant, évitez de transmettre via l'assistant des informations sensibles (santé, procédures disciplinaires, situation personnelle détaillée d'un salarié) ou limitez l'usage à des questions RH générales et non nominatives.
+    </div>
+    <p><strong>Finalité :</strong> assistance aux questions RH courantes pour l'équipe ayant accès à l'outil.</p>
+    <p><strong>Base légale :</strong> intérêt légitime à outiller la fonction RH interne (art. 6.1.f du RGPD) — à confirmer selon la nature exacte des échanges une fois le point ci-dessus clarifié.</p>
+    <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression des données vous concernant. Pour l'exercer, ou pour toute question sur le fonctionnement de l'assistant : <a href="mailto:shamsetdean@gmail.com">shamsetdean@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <p class="label">04</p>
+    <h2>Propriété intellectuelle</h2>
+    <p>Le code source, le design et la structure de {i} SHA sont la propriété de Shams Guettaf — Anthropotech Lab. Voir le fichier <a href="LICENSE">LICENSE</a> du dépôt pour les conditions d'utilisation.</p>
+  </section>
+
+  <section>
+    <p class="label">05</p>
+    <h2>Contact</h2>
+    <p>Pour toute question relative aux données traitées ou pour exercer vos droits RGPD : <a href="mailto:shamsetdean@gmail.com">shamsetdean@gmail.com</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Anthropotech Lab</p>
+  <p><a href="index.html">← Retour à {i} SHA</a></p>
+</footer>
+
+</body>
+</html>
