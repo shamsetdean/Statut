@@ -3,7 +3,7 @@
 <img src="assets/readme-banner.svg" alt="Statut - Assistant RH des agents" width="100%" />
 
 <p>
-  <a href="https://shamsetdean.github.io/isha/"><img src="https://img.shields.io/badge/Ouvrir-Statut-b3121b?style=flat-square" alt="Ouvrir Statut" /></a>
+  <a href="https://shamsetdean.github.io/Statut/"><img src="https://img.shields.io/badge/Ouvrir-Statut-b3121b?style=flat-square" alt="Ouvrir Statut" /></a>
   <img src="https://img.shields.io/badge/Acc%C3%A8s-r%C3%A9serv%C3%A9_%C3%A0_l'%C3%A9quipe-0f1c2e?style=flat-square" alt="Accès réservé à l'équipe" />
   <img src="https://img.shields.io/badge/Statut-b%C3%AAta-b8912b?style=flat-square" alt="Version bêta" />
   <img src="https://img.shields.io/badge/Prix-gratuit-0f1c2e?style=flat-square" alt="Prix gratuit" />
