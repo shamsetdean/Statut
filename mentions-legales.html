@@ -3,50 +3,79 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mentions légales — {i} SHA</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<meta name="author" content="Shams GUETTAF">
+<title>Mentions légales — Statut</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0b0d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23d4af37'%3ES%3C/text%3E%3Ccircle cx='50' cy='46' r='4' fill='%23e3262f'/%3E%3C/svg%3E">
 <style>
-:root{
-  --accent:#2563eb; --accent-light:#dbeafe;
-  --bg:#f8fafc; --surface:#ffffff; --border:#e2e8f0;
-  --text:#0f172a; --muted:#64748b;
-  --warning:#d97706; --warning-bg:#fffbeb; --warning-border:#fde68a;
-  --radius:12px;
-}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.7}
-header{padding:1rem 1.5rem;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;background:var(--surface)}
-header strong{color:var(--text)}
-header a{color:var(--muted);text-decoration:none;font-size:.85rem}
-header a:hover{color:var(--accent)}
-main{max-width:700px;margin:0 auto;padding:3rem 1.5rem 5rem}
-h1{font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:.4rem;letter-spacing:-.01em}
-.sub{color:var(--muted);font-size:.88rem;margin-bottom:2.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--border)}
-section{margin-bottom:2.1rem;padding-bottom:2.1rem;border-bottom:1px solid var(--border)}
-section:last-of-type{border-bottom:none}
-.label{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
-h2{font-size:1.1rem;font-weight:700;margin-bottom:.7rem}
-p{font-size:.91rem;color:var(--muted);margin-bottom:.65rem}
-p:last-child{margin-bottom:0}
-strong{color:var(--text);font-weight:700}
-a{color:var(--accent)}
-.info{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.1rem 1.3rem;margin:.85rem 0}
-.info p{font-size:.87rem;margin-bottom:.4rem}
-.info p:last-child{margin-bottom:0}
-.warn{background:var(--warning-bg);border:1px solid var(--warning-border);border-radius:var(--radius);padding:1rem 1.25rem;margin:.9rem 0;font-size:.87rem;color:#7a4a06}
-footer{max-width:700px;margin:0 auto;padding:1.5rem;font-size:.78rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
-footer a{color:inherit}
+  :root {
+    --ink: #0b0b0d;
+    --line: #e7e3da;
+    --red: #d81f28;
+    --gold: #b8912b;
+    --gold-soft: #f6eed6;
+    --paper-2: #faf8f3;
+    --muted: #6b6870;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--sans); background: #fff; color: var(--ink); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  a { color: var(--red); text-decoration: none; border-bottom: 1px solid rgba(216,31,40,0.3); }
+  a:hover { border-color: var(--red); }
+
+  header {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0.85rem 1.25rem;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  header::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px;
+    background: linear-gradient(90deg, var(--red), var(--gold), var(--red));
+  }
+  .brand { display: flex; align-items: center; gap: 0.7rem; font-family: var(--serif); font-weight: 700; font-size: 1.15rem; }
+  .brand .dot { color: var(--red); }
+  .monogram {
+    width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center;
+    background: var(--ink); color: #e2c25a; font-family: var(--serif); font-weight: 700; font-size: 1.1rem; position: relative;
+  }
+  .monogram::after { content: ""; position: absolute; right: 5px; bottom: 6px; width: 5px; height: 5px; border-radius: 50%; background: var(--red); }
+  .back { font-size: 0.875rem; color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 0.4rem 0.8rem; }
+  .back:hover { border-color: var(--red); color: var(--red); }
+
+  main { max-width: 760px; margin: 0 auto; padding: 3rem 1.25rem 2rem; }
+  h1 { font-family: var(--serif); font-size: 2.4rem; line-height: 1.1; letter-spacing: -0.02em; }
+  h1 .dot { color: var(--red); }
+  .sub { margin-top: 0.75rem; color: var(--muted); font-size: 0.9375rem; }
+
+  section { margin-top: 2.25rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+  .label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; color: var(--gold); }
+  h2 { font-family: var(--serif); font-size: 1.45rem; margin: 0.25rem 0 0.9rem; }
+  section p { margin-bottom: 0.8rem; font-size: 0.975rem; }
+  .info { background: var(--paper-2); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.15rem; margin-bottom: 1rem; }
+  .info p { margin-bottom: 0.35rem; }
+  .info p:last-child { margin-bottom: 0; }
+  .warn { background: var(--gold-soft); border: 1px solid #e6d49b; border-left: 4px solid var(--red); border-radius: 12px; padding: 1rem 1.15rem; margin: 1rem 0; font-size: 0.95rem; color: #3d3008; }
+
+  footer { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 3rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 1rem; font-size: 0.85rem; color: var(--muted); flex-wrap: wrap; }
+
+  @media (max-width: 480px) { h1 { font-size: 2rem; } main { padding-top: 2rem; } }
 </style>
 </head>
 <body>
 
 <header>
-  <strong>{i} SHA — Assistant RH</strong>
-  <a href="index.html">← Retour</a>
+  <div class="brand"><span class="monogram" aria-hidden="true">S</span><span>Statut<span class="dot">.</span></span></div>
+  <a class="back" href="index.html">Retour</a>
 </header>
 
 <main>
-  <h1>Mentions légales</h1>
-  <p class="sub">Conformément à la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (LCEN) et au RGPD.<br>Dernière mise à jour : août 2026.</p>
+  <h1>Mentions légales<span class="dot">.</span></h1>
+  <p class="sub">Conformément à la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (LCEN) et au RGPD.<br>Dernière mise à jour : novembre 2026.</p>
 
   <section>
     <p class="label">01</p>
@@ -55,7 +84,7 @@ footer a{color:inherit}
       <p><strong>Nom :</strong> Shams Guettaf — Anthropotech Lab</p>
       <p><strong>Contact :</strong> <a href="mailto:shamsetdean@gmail.com">shamsetdean@gmail.com</a></p>
     </div>
-    <p>{i} SHA est un outil expérimental (version bêta) d'assistance RH, à accès restreint aux membres d'une équipe identifiée.</p>
+    <p>Statut est un outil expérimental (version bêta) d'assistance RH, à accès restreint aux membres d'une équipe identifiée.</p>
   </section>
 
   <section>
@@ -72,7 +101,7 @@ footer a{color:inherit}
     <h2>Données personnelles — RGPD</h2>
     <p>L'accès à l'outil est protégé par un mot de passe partagé au sein de l'équipe. Les échanges avec l'assistant conversationnel sont transmis à <strong>Chatbase</strong>, un prestataire tiers, pour générer les réponses.</p>
     <div class="warn">
-      ⚠ <strong>Point à valider avant tout usage impliquant des données sensibles :</strong> le recours à un chatbot tiers pour un usage RH peut impliquer un transfert de données hors Union européenne, selon la localisation des serveurs de Chatbase. Ce point (encadrement du transfert, base légale précise, durée de conservation chez le sous-traitant) n'a pas encore fait l'objet d'une revue juridique complète. En attendant, évitez de transmettre via l'assistant des informations sensibles (santé, procédures disciplinaires, situation personnelle détaillée d'un salarié) ou limitez l'usage à des questions RH générales et non nominatives.
+      <strong>Point à valider avant tout usage impliquant des données sensibles :</strong> le recours à un chatbot tiers pour un usage RH peut impliquer un transfert de données hors Union européenne, selon la localisation des serveurs de Chatbase. Ce point (encadrement du transfert, base légale précise, durée de conservation chez le sous-traitant) n'a pas encore fait l'objet d'une revue juridique complète. En attendant, évitez de transmettre via l'assistant des informations sensibles (santé, procédures disciplinaires, situation personnelle détaillée d'un agent) ou limitez l'usage à des questions RH générales et non nominatives.
     </div>
     <p><strong>Finalité :</strong> assistance aux questions RH courantes pour l'équipe ayant accès à l'outil.</p>
     <p><strong>Base légale :</strong> intérêt légitime à outiller la fonction RH interne (art. 6.1.f du RGPD) — à confirmer selon la nature exacte des échanges une fois le point ci-dessus clarifié.</p>
@@ -82,7 +111,7 @@ footer a{color:inherit}
   <section>
     <p class="label">04</p>
     <h2>Propriété intellectuelle</h2>
-    <p>Le code source, le design et la structure de {i} SHA sont la propriété de Shams Guettaf — Anthropotech Lab. Voir le fichier <a href="LICENSE">LICENSE</a> du dépôt pour les conditions d'utilisation.</p>
+    <p>Le code source, le design et la structure de Statut sont la propriété de Shams Guettaf — Anthropotech Lab. Voir le fichier <a href="LICENSE">LICENSE</a> du dépôt pour les conditions d'utilisation.</p>
   </section>
 
   <section>
@@ -94,7 +123,7 @@ footer a{color:inherit}
 
 <footer>
   <p>© 2026 Anthropotech Lab</p>
-  <p><a href="index.html">← Retour à {i} SHA</a></p>
+  <p><a href="index.html">Retour à Statut</a></p>
 </footer>
 
 </body>
